@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (gitignored) and fill in your project ID.
+project = "your-gcp-project-id"
+
+# Optional overrides — defaults shown.
+# region       = "us-central1"
+# zone         = "us-central1-c"
+# machine_type = "e2-micro"
